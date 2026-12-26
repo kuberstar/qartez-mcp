@@ -25,6 +25,7 @@
     <img alt="MSRV 1.90" src="https://img.shields.io/badge/MSRV-1.90-orange.svg">
     <img alt="38 languages" src="https://img.shields.io/badge/languages-38-green.svg">
     <img alt="43 MCP tools" src="https://img.shields.io/badge/MCP_tools-43-purple.svg">
+    <a href="https://www.tensorblock.co/mcp/servers/github-kuberstar-qartez-mcp-1fac0494"><img src="https://mcp-index.tensorblock.co/v1/servers/github-kuberstar-qartez-mcp-1fac0494/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
   </p>
 </p>
 
